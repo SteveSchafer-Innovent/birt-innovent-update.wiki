@@ -1,9 +1,9 @@
-[Installation](Installation.md)
+[Installation](Installation)
 
-[Return to Controls Library](http://code.google.com/p/birt-controls-lib/wiki/Installation)
+[Return to Controls Library](https://github.com/innoventsolutions/birt-controls-lib/wiki)
 
-[Return to Functions Library](http://code.google.com/p/birt-functions-lib/wiki/Installation)
+[Return to Functions Library](https://github.com/innoventsolutions/birt-functions-lib/wiki)
 
-[Install 2.3.2](install_232.md)
+[Install 2.3.2](install_232)
 
-[Install 2.5.1](install_251.md)
+[Install 2.5.1](install_251)
